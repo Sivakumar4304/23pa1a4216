@@ -1,0 +1,24 @@
+{
+  "name": "campus-evaluation-fs",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u00002\u00003\u0000p\u0000a\u00001\u0000a\u00004\u00002\u00001\u00006\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sivakumar4304/23pa1a4216.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Sivakumar4304/23pa1a4216/issues"
+  },
+  "homepage": "https://github.com/Sivakumar4304/23pa1a4216#readme",
+  "dependencies": {
+    "axios": "^1.18.1",
+    "dotenv": "^17.4.2"
+  }
+}
